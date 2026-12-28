@@ -1,0 +1,246 @@
+{
+ "description": "Battery health measurements recorded by Tessie during the trip window. capacity_kwh is the estimated usable pack capacity; max_range_mi is the estimated rated range at 100%.",
+ "count": 30,
+ "results": [
+  {
+   "timestamp": 1798012808,
+   "timestamp_utc": "2026-12-23T08:00:08Z",
+   "capacity_kwh": 64.06,
+   "max_range_mi": 229.88,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 105762
+  },
+  {
+   "timestamp": 1798021301,
+   "timestamp_utc": "2026-12-23T10:21:41Z",
+   "capacity_kwh": 64.06,
+   "max_range_mi": 231.89,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 105904
+  },
+  {
+   "timestamp": 1798029926,
+   "timestamp_utc": "2026-12-23T12:45:26Z",
+   "capacity_kwh": 64.04,
+   "max_range_mi": 230.5,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 106006
+  },
+  {
+   "timestamp": 1798045204,
+   "timestamp_utc": "2026-12-23T17:00:04Z",
+   "capacity_kwh": 63.92,
+   "max_range_mi": 230.16,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 106135
+  },
+  {
+   "timestamp": 1798052548,
+   "timestamp_utc": "2026-12-23T19:02:28Z",
+   "capacity_kwh": 63.92,
+   "max_range_mi": 230.03,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 106240
+  },
+  {
+   "timestamp": 1798060048,
+   "timestamp_utc": "2026-12-23T21:07:28Z",
+   "capacity_kwh": 63.9,
+   "max_range_mi": 231.04,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 106339
+  },
+  {
+   "timestamp": 1798066232,
+   "timestamp_utc": "2026-12-23T22:50:32Z",
+   "capacity_kwh": 63.9,
+   "max_range_mi": 231.89,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 106428
+  },
+  {
+   "timestamp": 1798070118,
+   "timestamp_utc": "2026-12-23T23:55:18Z",
+   "capacity_kwh": 63.88,
+   "max_range_mi": 232.24,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 106491
+  },
+  {
+   "timestamp": 1798076147,
+   "timestamp_utc": "2026-12-24T01:35:47Z",
+   "capacity_kwh": 63.88,
+   "max_range_mi": 230.17,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 106576
+  },
+  {
+   "timestamp": 1798082573,
+   "timestamp_utc": "2026-12-24T03:22:53Z",
+   "capacity_kwh": 63.86,
+   "max_range_mi": 232.19,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 106691
+  },
+  {
+   "timestamp": 1798087920,
+   "timestamp_utc": "2026-12-24T04:52:00Z",
+   "capacity_kwh": 63.86,
+   "max_range_mi": 229.58,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 106747
+  },
+  {
+   "timestamp": 1798094723,
+   "timestamp_utc": "2026-12-24T06:45:23Z",
+   "capacity_kwh": 63.84,
+   "max_range_mi": 229.77,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 106854
+  },
+  {
+   "timestamp": 1798095969,
+   "timestamp_utc": "2026-12-24T07:06:09Z",
+   "capacity_kwh": 63.84,
+   "max_range_mi": 229.71,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 106867
+  },
+  {
+   "timestamp": 1798100597,
+   "timestamp_utc": "2026-12-24T08:23:17Z",
+   "capacity_kwh": 63.82,
+   "max_range_mi": 230.86,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 106954
+  },
+  {
+   "timestamp": 1798104753,
+   "timestamp_utc": "2026-12-24T09:32:33Z",
+   "capacity_kwh": 63.82,
+   "max_range_mi": 229.54,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 107008
+  },
+  {
+   "timestamp": 1798108273,
+   "timestamp_utc": "2026-12-24T10:31:13Z",
+   "capacity_kwh": 63.82,
+   "max_range_mi": 229.39,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 107077
+  },
+  {
+   "timestamp": 1798113766,
+   "timestamp_utc": "2026-12-24T12:02:46Z",
+   "capacity_kwh": 63.8,
+   "max_range_mi": 231.17,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 107113
+  },
+  {
+   "timestamp": 1798119772,
+   "timestamp_utc": "2026-12-24T13:42:52Z",
+   "capacity_kwh": 63.8,
+   "max_range_mi": 231.49,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 107212
+  },
+  {
+   "timestamp": 1798126943,
+   "timestamp_utc": "2026-12-24T15:42:23Z",
+   "capacity_kwh": 63.8,
+   "max_range_mi": 230.12,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 107317
+  },
+  {
+   "timestamp": 1798133429,
+   "timestamp_utc": "2026-12-24T17:30:29Z",
+   "capacity_kwh": 63.8,
+   "max_range_mi": 230.05,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 107434
+  },
+  {
+   "timestamp": 1798138716,
+   "timestamp_utc": "2026-12-24T18:58:36Z",
+   "capacity_kwh": 63.8,
+   "max_range_mi": 231.6,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 107522
+  },
+  {
+   "timestamp": 1798145187,
+   "timestamp_utc": "2026-12-24T20:46:27Z",
+   "capacity_kwh": 63.8,
+   "max_range_mi": 228.35,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 107613
+  },
+  {
+   "timestamp": 1798151268,
+   "timestamp_utc": "2026-12-24T22:27:48Z",
+   "capacity_kwh": 63.8,
+   "max_range_mi": 229.78,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 107706
+  },
+  {
+   "timestamp": 1798158282,
+   "timestamp_utc": "2026-12-25T00:24:42Z",
+   "capacity_kwh": 63.78,
+   "max_range_mi": 229.7,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 107818
+  },
+  {
+   "timestamp": 1798163911,
+   "timestamp_utc": "2026-12-25T01:58:31Z",
+   "capacity_kwh": 63.78,
+   "max_range_mi": 229.94,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 107919
+  },
+  {
+   "timestamp": 1798169519,
+   "timestamp_utc": "2026-12-25T03:31:59Z",
+   "capacity_kwh": 63.76,
+   "max_range_mi": 230.26,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 107998
+  },
+  {
+   "timestamp": 1798175385,
+   "timestamp_utc": "2026-12-25T05:09:45Z",
+   "capacity_kwh": 63.76,
+   "max_range_mi": 230.83,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 108103
+  },
+  {
+   "timestamp": 1798180122,
+   "timestamp_utc": "2026-12-25T06:28:42Z",
+   "capacity_kwh": 63.76,
+   "max_range_mi": 231.03,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 108172
+  },
+  {
+   "timestamp": 1798186154,
+   "timestamp_utc": "2026-12-25T08:09:14Z",
+   "capacity_kwh": 63.74,
+   "max_range_mi": 229.72,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 108272
+  },
+  {
+   "timestamp": 1798192163,
+   "timestamp_utc": "2026-12-25T09:49:23Z",
+   "capacity_kwh": 63.72,
+   "max_range_mi": 229.94,
+   "max_ideal_range_mi": 0,
+   "odometer_mi": 108345
+  }
+ ]
+}

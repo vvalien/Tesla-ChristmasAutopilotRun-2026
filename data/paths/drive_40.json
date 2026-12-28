@@ -1,0 +1,46 @@
+{
+ "drive_number": 40,
+ "drive_started_at": 1798168563,
+ "drive_ended_at": 1798168583,
+ "from": "1510 Cracker Barrel Lane, Knoxville, Tennessee 37914, United States",
+ "to": "7235 Strawberry Plains Pike, Knoxville, Tennessee 37914, United States",
+ "point_count": 3,
+ "points": [
+  {
+   "drive_number": 40,
+   "timestamp": 1798168563,
+   "latitude": 36.001453,
+   "longitude": -83.77831,
+   "heading": null,
+   "battery_level": 57,
+   "speed": 0,
+   "odometer": 107997.63,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-25T03:16:03Z"
+  },
+  {
+   "drive_number": 40,
+   "timestamp": 1798168569,
+   "latitude": 36.001457,
+   "longitude": -83.77827,
+   "heading": 84,
+   "battery_level": 57,
+   "speed": 0,
+   "odometer": 107997.63,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-25T03:16:09Z"
+  },
+  {
+   "drive_number": 40,
+   "timestamp": 1798168583,
+   "latitude": 36.001476,
+   "longitude": -83.77805,
+   "heading": 85,
+   "battery_level": 57,
+   "speed": 0,
+   "odometer": 107997.65,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-25T03:16:23Z"
+  }
+ ]
+}

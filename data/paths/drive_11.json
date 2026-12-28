@@ -1,0 +1,46 @@
+{
+ "drive_number": 11,
+ "drive_started_at": 1798074179,
+ "drive_ended_at": 1798074209,
+ "from": "2261 Uptown Loop Road Northeast, Albuquerque, New Mexico 87110, United States",
+ "to": "2200 Louisiana Blvd NE, Albuquerque, New Mexico 87110, United States",
+ "point_count": 3,
+ "points": [
+  {
+   "drive_number": 11,
+   "timestamp": 1798074197,
+   "latitude": 35.10421,
+   "longitude": -106.565735,
+   "heading": null,
+   "battery_level": 5,
+   "speed": 0,
+   "odometer": 106575.94,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T01:03:17Z"
+  },
+  {
+   "drive_number": 11,
+   "timestamp": 1798074201,
+   "latitude": 35.10421,
+   "longitude": -106.565735,
+   "heading": null,
+   "battery_level": 5,
+   "speed": 0,
+   "odometer": 106575.94,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T01:03:21Z"
+  },
+  {
+   "drive_number": 11,
+   "timestamp": 1798074209,
+   "latitude": 35.10423,
+   "longitude": -106.56571,
+   "heading": 51,
+   "battery_level": 5,
+   "speed": 0,
+   "odometer": 106575.94,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T01:03:29Z"
+  }
+ ]
+}

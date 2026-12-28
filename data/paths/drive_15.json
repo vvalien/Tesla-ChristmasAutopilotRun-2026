@@ -1,0 +1,58 @@
+{
+ "drive_number": 15,
+ "drive_started_at": 1798081915,
+ "drive_ended_at": 1798081944,
+ "from": "2516 Historic Route 66, Santa Rosa, New Mexico 88435, United States",
+ "to": "2516 Historic Route 66, Santa Rosa, New Mexico 88435, United States",
+ "point_count": 4,
+ "points": [
+  {
+   "drive_number": 15,
+   "timestamp": 1798081915,
+   "latitude": 34.94716,
+   "longitude": -104.64827,
+   "heading": null,
+   "battery_level": 13,
+   "speed": 0,
+   "odometer": 106690.8,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T03:11:55Z"
+  },
+  {
+   "drive_number": 15,
+   "timestamp": 1798081923,
+   "latitude": 34.94714,
+   "longitude": -104.64824,
+   "heading": 124,
+   "battery_level": 13,
+   "speed": 1,
+   "odometer": 106690.805,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T03:12:03Z"
+  },
+  {
+   "drive_number": 15,
+   "timestamp": 1798081931,
+   "latitude": 34.94707,
+   "longitude": -104.64813,
+   "heading": 122,
+   "battery_level": 13,
+   "speed": 1,
+   "odometer": 106690.805,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T03:12:11Z"
+  },
+  {
+   "drive_number": 15,
+   "timestamp": 1798081944,
+   "latitude": 34.946976,
+   "longitude": -104.648125,
+   "heading": 177,
+   "battery_level": 13,
+   "speed": 0,
+   "odometer": 106690.81,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T03:12:24Z"
+  }
+ ]
+}

@@ -1,0 +1,3690 @@
+{
+ "description": "Firmware alerts (vehicle error/warning codes) recorded by Tessie during the trip window.",
+ "count": 124,
+ "results": [
+  {
+   "alert_number": 1,
+   "timestamp": 1798010584,
+   "timestamp_utc": "2026-12-23T07:23:04Z",
+   "name": "APP_w218_lcSpeedExceededLimit",
+   "description": "The driver attempts to activate Autosteer, but it is unavailable for the rest of the drive due to the vehicle being driven over 85mph (140kph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable for the rest of the drive. To regain Autopilot functionality, the driver must put the vehicle in Park and begin a new drive.",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 85mph (140kph).",
+   "clear_condition": "The vehicle enters Park.",
+   "customer_facing_messages": [
+    "Autosteer speed limit exceeded",
+    "Take control of steering wheel"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 5598,
+   "incidence_rate": 0.03,
+   "drive_number": null
+  },
+  {
+   "alert_number": 2,
+   "timestamp": 1798013925,
+   "timestamp_utc": "2026-12-23T08:18:45Z",
+   "name": "VCFRONT_a186_noDriveChgCableCon",
+   "description": "Drive has been requested while a charge cable is connected to the vehicle. The vehicle cannot enter drive until the charge cable has been disconnected.",
+   "impact": "Vehicle will not drive until the charge cable is disconnected.",
+   "condition": "Drive request while a charge cable is connected to the vehicle.",
+   "clear_condition": "Charge cable is disconnected from the vehicle.",
+   "customer_facing_messages": [
+    "Charge cable connected to vehicle",
+    "Disconnect charge cable to drive"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 44508,
+   "incidence_rate": 0.22,
+   "drive_number": 1
+  },
+  {
+   "alert_number": 3,
+   "timestamp": 1798014184,
+   "timestamp_utc": "2026-12-23T08:23:04Z",
+   "name": "APP_w218_lcSpeedExceededLimit",
+   "description": "The driver attempts to activate Autosteer, but it is unavailable for the rest of the drive due to the vehicle being driven over 85mph (140kph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable for the rest of the drive. To regain Autopilot functionality, the driver must put the vehicle in Park and begin a new drive.",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 85mph (140kph).",
+   "clear_condition": "The vehicle enters Park.",
+   "customer_facing_messages": [
+    "Autosteer speed limit exceeded",
+    "Take control of steering wheel"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 5598,
+   "incidence_rate": 0.03,
+   "drive_number": 1
+  },
+  {
+   "alert_number": 4,
+   "timestamp": 1798017525,
+   "timestamp_utc": "2026-12-23T09:18:45Z",
+   "name": "VCFRONT_a186_noDriveChgCableCon",
+   "description": "Drive has been requested while a charge cable is connected to the vehicle. The vehicle cannot enter drive until the charge cable has been disconnected.",
+   "impact": "Vehicle will not drive until the charge cable is disconnected.",
+   "condition": "Drive request while a charge cable is connected to the vehicle.",
+   "clear_condition": "Charge cable is disconnected from the vehicle.",
+   "customer_facing_messages": [
+    "Charge cable connected to vehicle",
+    "Disconnect charge cable to drive"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 44508,
+   "incidence_rate": 0.22,
+   "drive_number": 1
+  },
+  {
+   "alert_number": 5,
+   "timestamp": 1798017784,
+   "timestamp_utc": "2026-12-23T09:23:04Z",
+   "name": "APP_w218_lcSpeedExceededLimit",
+   "description": "The driver attempts to activate Autosteer, but it is unavailable for the rest of the drive due to the vehicle being driven over 85mph (140kph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable for the rest of the drive. To regain Autopilot functionality, the driver must put the vehicle in Park and begin a new drive.",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 85mph (140kph).",
+   "clear_condition": "The vehicle enters Park.",
+   "customer_facing_messages": [
+    "Autosteer speed limit exceeded",
+    "Take control of steering wheel"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 5598,
+   "incidence_rate": 0.03,
+   "drive_number": 1
+  },
+  {
+   "alert_number": 6,
+   "timestamp": 1798021125,
+   "timestamp_utc": "2026-12-23T10:18:45Z",
+   "name": "VCFRONT_a186_noDriveChgCableCon",
+   "description": "Drive has been requested while a charge cable is connected to the vehicle. The vehicle cannot enter drive until the charge cable has been disconnected.",
+   "impact": "Vehicle will not drive until the charge cable is disconnected.",
+   "condition": "Drive request while a charge cable is connected to the vehicle.",
+   "clear_condition": "Charge cable is disconnected from the vehicle.",
+   "customer_facing_messages": [
+    "Charge cable connected to vehicle",
+    "Disconnect charge cable to drive"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 44508,
+   "incidence_rate": 0.22,
+   "drive_number": null
+  },
+  {
+   "alert_number": 7,
+   "timestamp": 1798034395,
+   "timestamp_utc": "2026-12-23T13:59:55Z",
+   "name": "APP_w269_autopilotLimited",
+   "description": "The Autopilot electronic control unit (ECU) has detected a condition on the vehicle which limits Autopilot feature availability.",
+   "impact": "Autopilot features may not be available, or may not function as expected.",
+   "condition": "The Autopilot electronic control unit (ECU) has detected blocked cameras, loss of communication with cameras, or a turn indicator light that is not operating as expected.",
+   "clear_condition": "All cameras are unblocked. The Autopilot electronic control unit (ECU) can communicate with cameras and turn signals.",
+   "customer_facing_messages": [
+    "Autopilot features limited",
+    "Features may be restored on next drive"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 1694875,
+   "incidence_rate": 8.46,
+   "drive_number": null
+  },
+  {
+   "alert_number": 8,
+   "timestamp": 1798034408,
+   "timestamp_utc": "2026-12-23T14:00:08Z",
+   "name": "APP_w304_lssCamBlockedStatus",
+   "description": "One or more cameras has reported a blocked view, limiting Lane Support Systems (LSS) features like Lane Departure Avoidance (LDA) and Side Collision Warning (SCW).",
+   "impact": "Lane Support Systems (LSS) features including Lane Departure Avoidance (LDA) and Side Collision Warning (SCW) may not be available, or may not function as expected. The User Interface (UI) may not show radiating lines around the vehicle detecting that an object is nearby, and may not warn the driver that an object is in the vehicle's blind spot when changing lanes.",
+   "condition": "The Autopilot electronic control unit (ECU) has detected that one or more of the cameras is blocked.",
+   "clear_condition": "This alert will clear when all cameras are unblocked.",
+   "customer_facing_messages": [
+    "Camera blocked or blinded",
+    "Clean camera or wait for it to regain visibility"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 1263169,
+   "incidence_rate": 6.3,
+   "drive_number": null
+  },
+  {
+   "alert_number": 9,
+   "timestamp": 1798034819,
+   "timestamp_utc": "2026-12-23T14:06:59Z",
+   "name": "APP_w212_lcUnavailableStrikeOut",
+   "description": "The Autopilot Automatic Lane Change (ALC) feature is disabled for the rest of the drive because the driver's hands were not detected on the steering wheel / yoke after 3 audible reminders. To re-enable ALC, the driver must put the vehicle in Park and begin a new drive.",
+   "impact": "ALC is disabled for the rest of the drive. The driver must put the vehicle in Park and begin a new drive to regain ALC functionality.",
+   "condition": "After 3 audible reminders, the driver's hands are not detected on the steering wheel / yoke.",
+   "clear_condition": "Clears after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer unavailable for the rest of this drive",
+    "Hold steering wheel warning ignored multiple times"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 14609,
+   "incidence_rate": 0.07,
+   "drive_number": null
+  },
+  {
+   "alert_number": 10,
+   "timestamp": 1798035312,
+   "timestamp_utc": "2026-12-23T14:15:12Z",
+   "name": "APP_w390_cabinCamVisDegraded",
+   "description": "Driver monitoring features may be limited due to degraded driver visibility. View cabin camera stream preview from service menu to identify obstructions that may degrade driver visibility.",
+   "impact": "Driver monitoring features may be limited.",
+   "condition": "The cabin camera view of driver is degraded.",
+   "clear_condition": "Clears automatically after driver visibility is no longer degraded.",
+   "customer_facing_messages": [
+    "Cabin camera view of driver blocked / unclear",
+    "Driver monitoring features may be limited"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 57881,
+   "incidence_rate": 0.29,
+   "drive_number": null
+  },
+  {
+   "alert_number": 11,
+   "timestamp": 1798037995,
+   "timestamp_utc": "2026-12-23T14:59:55Z",
+   "name": "APP_w269_autopilotLimited",
+   "description": "The Autopilot electronic control unit (ECU) has detected a condition on the vehicle which limits Autopilot feature availability.",
+   "impact": "Autopilot features may not be available, or may not function as expected.",
+   "condition": "The Autopilot electronic control unit (ECU) has detected blocked cameras, loss of communication with cameras, or a turn indicator light that is not operating as expected.",
+   "clear_condition": "All cameras are unblocked. The Autopilot electronic control unit (ECU) can communicate with cameras and turn signals.",
+   "customer_facing_messages": [
+    "Autopilot features limited",
+    "Features may be restored on next drive"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 1694875,
+   "incidence_rate": 8.46,
+   "drive_number": 3
+  },
+  {
+   "alert_number": 12,
+   "timestamp": 1798038008,
+   "timestamp_utc": "2026-12-23T15:00:08Z",
+   "name": "APP_w304_lssCamBlockedStatus",
+   "description": "One or more cameras has reported a blocked view, limiting Lane Support Systems (LSS) features like Lane Departure Avoidance (LDA) and Side Collision Warning (SCW).",
+   "impact": "Lane Support Systems (LSS) features including Lane Departure Avoidance (LDA) and Side Collision Warning (SCW) may not be available, or may not function as expected. The User Interface (UI) may not show radiating lines around the vehicle detecting that an object is nearby, and may not warn the driver that an object is in the vehicle's blind spot when changing lanes.",
+   "condition": "The Autopilot electronic control unit (ECU) has detected that one or more of the cameras is blocked.",
+   "clear_condition": "This alert will clear when all cameras are unblocked.",
+   "customer_facing_messages": [
+    "Camera blocked or blinded",
+    "Clean camera or wait for it to regain visibility"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 1263169,
+   "incidence_rate": 6.3,
+   "drive_number": 3
+  },
+  {
+   "alert_number": 13,
+   "timestamp": 1798038419,
+   "timestamp_utc": "2026-12-23T15:06:59Z",
+   "name": "APP_w212_lcUnavailableStrikeOut",
+   "description": "The Autopilot Automatic Lane Change (ALC) feature is disabled for the rest of the drive because the driver's hands were not detected on the steering wheel / yoke after 3 audible reminders. To re-enable ALC, the driver must put the vehicle in Park and begin a new drive.",
+   "impact": "ALC is disabled for the rest of the drive. The driver must put the vehicle in Park and begin a new drive to regain ALC functionality.",
+   "condition": "After 3 audible reminders, the driver's hands are not detected on the steering wheel / yoke.",
+   "clear_condition": "Clears after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer unavailable for the rest of this drive",
+    "Hold steering wheel warning ignored multiple times"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 14609,
+   "incidence_rate": 0.07,
+   "drive_number": 3
+  },
+  {
+   "alert_number": 14,
+   "timestamp": 1798038912,
+   "timestamp_utc": "2026-12-23T15:15:12Z",
+   "name": "APP_w390_cabinCamVisDegraded",
+   "description": "Driver monitoring features may be limited due to degraded driver visibility. View cabin camera stream preview from service menu to identify obstructions that may degrade driver visibility.",
+   "impact": "Driver monitoring features may be limited.",
+   "condition": "The cabin camera view of driver is degraded.",
+   "clear_condition": "Clears automatically after driver visibility is no longer degraded.",
+   "customer_facing_messages": [
+    "Cabin camera view of driver blocked / unclear",
+    "Driver monitoring features may be limited"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 57881,
+   "incidence_rate": 0.29,
+   "drive_number": 4
+  },
+  {
+   "alert_number": 15,
+   "timestamp": 1798041238,
+   "timestamp_utc": "2026-12-23T15:53:58Z",
+   "name": "VCFRONT_a186_noDriveChgCableCon",
+   "description": "Drive has been requested while a charge cable is connected to the vehicle. The vehicle cannot enter drive until the charge cable has been disconnected.",
+   "impact": "Vehicle will not drive until the charge cable is disconnected.",
+   "condition": "Drive request while a charge cable is connected to the vehicle.",
+   "clear_condition": "Charge cable is disconnected from the vehicle.",
+   "customer_facing_messages": [
+    "Charge cable connected to vehicle",
+    "Disconnect charge cable to drive"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 44508,
+   "incidence_rate": 0.22,
+   "drive_number": 4
+  },
+  {
+   "alert_number": 16,
+   "timestamp": 1798041707,
+   "timestamp_utc": "2026-12-23T16:01:47Z",
+   "name": "APP_w390_cabinCamVisDegraded",
+   "description": "Driver monitoring features may be limited due to degraded driver visibility. View cabin camera stream preview from service menu to identify obstructions that may degrade driver visibility.",
+   "impact": "Driver monitoring features may be limited.",
+   "condition": "The cabin camera view of driver is degraded.",
+   "clear_condition": "Clears automatically after driver visibility is no longer degraded.",
+   "customer_facing_messages": [
+    "Cabin camera view of driver blocked / unclear",
+    "Driver monitoring features may be limited"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 57881,
+   "incidence_rate": 0.29,
+   "drive_number": 4
+  },
+  {
+   "alert_number": 17,
+   "timestamp": 1798044838,
+   "timestamp_utc": "2026-12-23T16:53:58Z",
+   "name": "VCFRONT_a186_noDriveChgCableCon",
+   "description": "Drive has been requested while a charge cable is connected to the vehicle. The vehicle cannot enter drive until the charge cable has been disconnected.",
+   "impact": "Vehicle will not drive until the charge cable is disconnected.",
+   "condition": "Drive request while a charge cable is connected to the vehicle.",
+   "clear_condition": "Charge cable is disconnected from the vehicle.",
+   "customer_facing_messages": [
+    "Charge cable connected to vehicle",
+    "Disconnect charge cable to drive"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 44508,
+   "incidence_rate": 0.22,
+   "drive_number": null
+  },
+  {
+   "alert_number": 18,
+   "timestamp": 1798045307,
+   "timestamp_utc": "2026-12-23T17:01:47Z",
+   "name": "APP_w390_cabinCamVisDegraded",
+   "description": "Driver monitoring features may be limited due to degraded driver visibility. View cabin camera stream preview from service menu to identify obstructions that may degrade driver visibility.",
+   "impact": "Driver monitoring features may be limited.",
+   "condition": "The cabin camera view of driver is degraded.",
+   "clear_condition": "Clears automatically after driver visibility is no longer degraded.",
+   "customer_facing_messages": [
+    "Cabin camera view of driver blocked / unclear",
+    "Driver monitoring features may be limited"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 57881,
+   "incidence_rate": 0.29,
+   "drive_number": 5
+  },
+  {
+   "alert_number": 19,
+   "timestamp": 1798046945,
+   "timestamp_utc": "2026-12-23T17:29:05Z",
+   "name": "APP_w390_cabinCamVisDegraded",
+   "description": "Driver monitoring features may be limited due to degraded driver visibility. View cabin camera stream preview from service menu to identify obstructions that may degrade driver visibility.",
+   "impact": "Driver monitoring features may be limited.",
+   "condition": "The cabin camera view of driver is degraded.",
+   "clear_condition": "Clears automatically after driver visibility is no longer degraded.",
+   "customer_facing_messages": [
+    "Cabin camera view of driver blocked / unclear",
+    "Driver monitoring features may be limited"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 57881,
+   "incidence_rate": 0.29,
+   "drive_number": 5
+  },
+  {
+   "alert_number": 20,
+   "timestamp": 1798047277,
+   "timestamp_utc": "2026-12-23T17:34:37Z",
+   "name": "APP_w390_cabinCamVisDegraded",
+   "description": "Driver monitoring features may be limited due to degraded driver visibility. View cabin camera stream preview from service menu to identify obstructions that may degrade driver visibility.",
+   "impact": "Driver monitoring features may be limited.",
+   "condition": "The cabin camera view of driver is degraded.",
+   "clear_condition": "Clears automatically after driver visibility is no longer degraded.",
+   "customer_facing_messages": [
+    "Cabin camera view of driver blocked / unclear",
+    "Driver monitoring features may be limited"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 57881,
+   "incidence_rate": 0.29,
+   "drive_number": 5
+  },
+  {
+   "alert_number": 21,
+   "timestamp": 1798048722,
+   "timestamp_utc": "2026-12-23T17:58:42Z",
+   "name": "VCFRONT_a186_noDriveChgCableCon",
+   "description": "Drive has been requested while a charge cable is connected to the vehicle. The vehicle cannot enter drive until the charge cable has been disconnected.",
+   "impact": "Vehicle will not drive until the charge cable is disconnected.",
+   "condition": "Drive request while a charge cable is connected to the vehicle.",
+   "clear_condition": "Charge cable is disconnected from the vehicle.",
+   "customer_facing_messages": [
+    "Charge cable connected to vehicle",
+    "Disconnect charge cable to drive"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 44508,
+   "incidence_rate": 0.22,
+   "drive_number": 5
+  },
+  {
+   "alert_number": 22,
+   "timestamp": 1798050545,
+   "timestamp_utc": "2026-12-23T18:29:05Z",
+   "name": "APP_w390_cabinCamVisDegraded",
+   "description": "Driver monitoring features may be limited due to degraded driver visibility. View cabin camera stream preview from service menu to identify obstructions that may degrade driver visibility.",
+   "impact": "Driver monitoring features may be limited.",
+   "condition": "The cabin camera view of driver is degraded.",
+   "clear_condition": "Clears automatically after driver visibility is no longer degraded.",
+   "customer_facing_messages": [
+    "Cabin camera view of driver blocked / unclear",
+    "Driver monitoring features may be limited"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 57881,
+   "incidence_rate": 0.29,
+   "drive_number": 5
+  },
+  {
+   "alert_number": 23,
+   "timestamp": 1798050877,
+   "timestamp_utc": "2026-12-23T18:34:37Z",
+   "name": "APP_w390_cabinCamVisDegraded",
+   "description": "Driver monitoring features may be limited due to degraded driver visibility. View cabin camera stream preview from service menu to identify obstructions that may degrade driver visibility.",
+   "impact": "Driver monitoring features may be limited.",
+   "condition": "The cabin camera view of driver is degraded.",
+   "clear_condition": "Clears automatically after driver visibility is no longer degraded.",
+   "customer_facing_messages": [
+    "Cabin camera view of driver blocked / unclear",
+    "Driver monitoring features may be limited"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 57881,
+   "incidence_rate": 0.29,
+   "drive_number": 5
+  },
+  {
+   "alert_number": 24,
+   "timestamp": 1798052322,
+   "timestamp_utc": "2026-12-23T18:58:42Z",
+   "name": "VCFRONT_a186_noDriveChgCableCon",
+   "description": "Drive has been requested while a charge cable is connected to the vehicle. The vehicle cannot enter drive until the charge cable has been disconnected.",
+   "impact": "Vehicle will not drive until the charge cable is disconnected.",
+   "condition": "Drive request while a charge cable is connected to the vehicle.",
+   "clear_condition": "Charge cable is disconnected from the vehicle.",
+   "customer_facing_messages": [
+    "Charge cable connected to vehicle",
+    "Disconnect charge cable to drive"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 44508,
+   "incidence_rate": 0.22,
+   "drive_number": null
+  },
+  {
+   "alert_number": 25,
+   "timestamp": 1798055218,
+   "timestamp_utc": "2026-12-23T19:46:58Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 6
+  },
+  {
+   "alert_number": 26,
+   "timestamp": 1798058818,
+   "timestamp_utc": "2026-12-23T20:46:58Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 6
+  },
+  {
+   "alert_number": 27,
+   "timestamp": 1798060480,
+   "timestamp_utc": "2026-12-23T21:14:40Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 7
+  },
+  {
+   "alert_number": 28,
+   "timestamp": 1798060483,
+   "timestamp_utc": "2026-12-23T21:14:43Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 7
+  },
+  {
+   "alert_number": 29,
+   "timestamp": 1798060520,
+   "timestamp_utc": "2026-12-23T21:15:20Z",
+   "name": "DI_a166_driverLeft",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects that the driver may no longer be in the driver's seat while the vehicle is not in Park.",
+   "impact": "The vehicle shifts into Park",
+   "condition": "The vehicle is not in Park and the front vehicle controller detects conditions indicating that the driver is leaving.",
+   "clear_condition": "The front vehicle controller reports that the driver's seat is occupied.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 518785,
+   "incidence_rate": 2.59,
+   "drive_number": 7
+  },
+  {
+   "alert_number": 30,
+   "timestamp": 1798060520,
+   "timestamp_utc": "2026-12-23T21:15:20Z",
+   "name": "EPBL_a195_parkForDriverIsLeaving",
+   "description": "The Electronic Parking Brake (EPB) reports the driver is leaving and parks the vehicle.",
+   "impact": "The EPB will be applied.",
+   "condition": "The EPB  attempted to park due to the driver being detected as leaving.",
+   "clear_condition": "The EPB reports it is not parked, or the alert clears automatically after 15 seconds.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 523800,
+   "incidence_rate": 2.61,
+   "drive_number": 7
+  },
+  {
+   "alert_number": 31,
+   "timestamp": 1798062679,
+   "timestamp_utc": "2026-12-23T21:51:19Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 7
+  },
+  {
+   "alert_number": 32,
+   "timestamp": 1798064080,
+   "timestamp_utc": "2026-12-23T22:14:40Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 7
+  },
+  {
+   "alert_number": 33,
+   "timestamp": 1798064083,
+   "timestamp_utc": "2026-12-23T22:14:43Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": null
+  },
+  {
+   "alert_number": 34,
+   "timestamp": 1798064120,
+   "timestamp_utc": "2026-12-23T22:15:20Z",
+   "name": "DI_a166_driverLeft",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects that the driver may no longer be in the driver's seat while the vehicle is not in Park.",
+   "impact": "The vehicle shifts into Park",
+   "condition": "The vehicle is not in Park and the front vehicle controller detects conditions indicating that the driver is leaving.",
+   "clear_condition": "The front vehicle controller reports that the driver's seat is occupied.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 518785,
+   "incidence_rate": 2.59,
+   "drive_number": null
+  },
+  {
+   "alert_number": 35,
+   "timestamp": 1798064120,
+   "timestamp_utc": "2026-12-23T22:15:20Z",
+   "name": "EPBL_a195_parkForDriverIsLeaving",
+   "description": "The Electronic Parking Brake (EPB) reports the driver is leaving and parks the vehicle.",
+   "impact": "The EPB will be applied.",
+   "condition": "The EPB  attempted to park due to the driver being detected as leaving.",
+   "clear_condition": "The EPB reports it is not parked, or the alert clears automatically after 15 seconds.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 523800,
+   "incidence_rate": 2.61,
+   "drive_number": null
+  },
+  {
+   "alert_number": 36,
+   "timestamp": 1798066279,
+   "timestamp_utc": "2026-12-23T22:51:19Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 9
+  },
+  {
+   "alert_number": 37,
+   "timestamp": 1798068626,
+   "timestamp_utc": "2026-12-23T23:30:26Z",
+   "name": "APP_w390_cabinCamVisDegraded",
+   "description": "Driver monitoring features may be limited due to degraded driver visibility. View cabin camera stream preview from service menu to identify obstructions that may degrade driver visibility.",
+   "impact": "Driver monitoring features may be limited.",
+   "condition": "The cabin camera view of driver is degraded.",
+   "clear_condition": "Clears automatically after driver visibility is no longer degraded.",
+   "customer_facing_messages": [
+    "Cabin camera view of driver blocked / unclear",
+    "Driver monitoring features may be limited"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 57881,
+   "incidence_rate": 0.29,
+   "drive_number": 9
+  },
+  {
+   "alert_number": 38,
+   "timestamp": 1798072226,
+   "timestamp_utc": "2026-12-24T00:30:26Z",
+   "name": "APP_w390_cabinCamVisDegraded",
+   "description": "Driver monitoring features may be limited due to degraded driver visibility. View cabin camera stream preview from service menu to identify obstructions that may degrade driver visibility.",
+   "impact": "Driver monitoring features may be limited.",
+   "condition": "The cabin camera view of driver is degraded.",
+   "clear_condition": "Clears automatically after driver visibility is no longer degraded.",
+   "customer_facing_messages": [
+    "Cabin camera view of driver blocked / unclear",
+    "Driver monitoring features may be limited"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 57881,
+   "incidence_rate": 0.29,
+   "drive_number": 10
+  },
+  {
+   "alert_number": 39,
+   "timestamp": 1798072605,
+   "timestamp_utc": "2026-12-24T00:36:45Z",
+   "name": "DI_a166_driverLeft",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects that the driver may no longer be in the driver's seat while the vehicle is not in Park.",
+   "impact": "The vehicle shifts into Park",
+   "condition": "The vehicle is not in Park and the front vehicle controller detects conditions indicating that the driver is leaving.",
+   "clear_condition": "The front vehicle controller reports that the driver's seat is occupied.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 518785,
+   "incidence_rate": 2.59,
+   "drive_number": 10
+  },
+  {
+   "alert_number": 40,
+   "timestamp": 1798072606,
+   "timestamp_utc": "2026-12-24T00:36:46Z",
+   "name": "EPBL_a195_parkForDriverIsLeaving",
+   "description": "The Electronic Parking Brake (EPB) reports the driver is leaving and parks the vehicle.",
+   "impact": "The EPB will be applied.",
+   "condition": "The EPB  attempted to park due to the driver being detected as leaving.",
+   "clear_condition": "The EPB reports it is not parked, or the alert clears automatically after 15 seconds.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 523800,
+   "incidence_rate": 2.61,
+   "drive_number": 10
+  },
+  {
+   "alert_number": 41,
+   "timestamp": 1798072725,
+   "timestamp_utc": "2026-12-24T00:38:45Z",
+   "name": "DI_a166_driverLeft",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects that the driver may no longer be in the driver's seat while the vehicle is not in Park.",
+   "impact": "The vehicle shifts into Park",
+   "condition": "The vehicle is not in Park and the front vehicle controller detects conditions indicating that the driver is leaving.",
+   "clear_condition": "The front vehicle controller reports that the driver's seat is occupied.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 518785,
+   "incidence_rate": 2.59,
+   "drive_number": 10
+  },
+  {
+   "alert_number": 42,
+   "timestamp": 1798072725,
+   "timestamp_utc": "2026-12-24T00:38:45Z",
+   "name": "EPBL_a195_parkForDriverIsLeaving",
+   "description": "The Electronic Parking Brake (EPB) reports the driver is leaving and parks the vehicle.",
+   "impact": "The EPB will be applied.",
+   "condition": "The EPB  attempted to park due to the driver being detected as leaving.",
+   "clear_condition": "The EPB reports it is not parked, or the alert clears automatically after 15 seconds.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 523800,
+   "incidence_rate": 2.61,
+   "drive_number": 10
+  },
+  {
+   "alert_number": 43,
+   "timestamp": 1798076205,
+   "timestamp_utc": "2026-12-24T01:36:45Z",
+   "name": "DI_a166_driverLeft",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects that the driver may no longer be in the driver's seat while the vehicle is not in Park.",
+   "impact": "The vehicle shifts into Park",
+   "condition": "The vehicle is not in Park and the front vehicle controller detects conditions indicating that the driver is leaving.",
+   "clear_condition": "The front vehicle controller reports that the driver's seat is occupied.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 518785,
+   "incidence_rate": 2.59,
+   "drive_number": 12
+  },
+  {
+   "alert_number": 44,
+   "timestamp": 1798076206,
+   "timestamp_utc": "2026-12-24T01:36:46Z",
+   "name": "EPBL_a195_parkForDriverIsLeaving",
+   "description": "The Electronic Parking Brake (EPB) reports the driver is leaving and parks the vehicle.",
+   "impact": "The EPB will be applied.",
+   "condition": "The EPB  attempted to park due to the driver being detected as leaving.",
+   "clear_condition": "The EPB reports it is not parked, or the alert clears automatically after 15 seconds.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 523800,
+   "incidence_rate": 2.61,
+   "drive_number": 12
+  },
+  {
+   "alert_number": 45,
+   "timestamp": 1798076325,
+   "timestamp_utc": "2026-12-24T01:38:45Z",
+   "name": "DI_a166_driverLeft",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects that the driver may no longer be in the driver's seat while the vehicle is not in Park.",
+   "impact": "The vehicle shifts into Park",
+   "condition": "The vehicle is not in Park and the front vehicle controller detects conditions indicating that the driver is leaving.",
+   "clear_condition": "The front vehicle controller reports that the driver's seat is occupied.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 518785,
+   "incidence_rate": 2.59,
+   "drive_number": 13
+  },
+  {
+   "alert_number": 46,
+   "timestamp": 1798076325,
+   "timestamp_utc": "2026-12-24T01:38:45Z",
+   "name": "EPBL_a195_parkForDriverIsLeaving",
+   "description": "The Electronic Parking Brake (EPB) reports the driver is leaving and parks the vehicle.",
+   "impact": "The EPB will be applied.",
+   "condition": "The EPB  attempted to park due to the driver being detected as leaving.",
+   "clear_condition": "The EPB reports it is not parked, or the alert clears automatically after 15 seconds.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 523800,
+   "incidence_rate": 2.61,
+   "drive_number": 13
+  },
+  {
+   "alert_number": 47,
+   "timestamp": 1798078076,
+   "timestamp_utc": "2026-12-24T02:07:56Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 14
+  },
+  {
+   "alert_number": 48,
+   "timestamp": 1798081560,
+   "timestamp_utc": "2026-12-24T03:06:00Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 14
+  },
+  {
+   "alert_number": 49,
+   "timestamp": 1798081676,
+   "timestamp_utc": "2026-12-24T03:07:56Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 14
+  },
+  {
+   "alert_number": 50,
+   "timestamp": 1798084243,
+   "timestamp_utc": "2026-12-24T03:50:43Z",
+   "name": "VCFRONT_a186_noDriveChgCableCon",
+   "description": "Drive has been requested while a charge cable is connected to the vehicle. The vehicle cannot enter drive until the charge cable has been disconnected.",
+   "impact": "Vehicle will not drive until the charge cable is disconnected.",
+   "condition": "Drive request while a charge cable is connected to the vehicle.",
+   "clear_condition": "Charge cable is disconnected from the vehicle.",
+   "customer_facing_messages": [
+    "Charge cable connected to vehicle",
+    "Disconnect charge cable to drive"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 44508,
+   "incidence_rate": 0.22,
+   "drive_number": 16
+  },
+  {
+   "alert_number": 51,
+   "timestamp": 1798084481,
+   "timestamp_utc": "2026-12-24T03:54:41Z",
+   "name": "EPBL_a195_parkForDriverIsLeaving",
+   "description": "The Electronic Parking Brake (EPB) reports the driver is leaving and parks the vehicle.",
+   "impact": "The EPB will be applied.",
+   "condition": "The EPB  attempted to park due to the driver being detected as leaving.",
+   "clear_condition": "The EPB reports it is not parked, or the alert clears automatically after 15 seconds.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 523800,
+   "incidence_rate": 2.61,
+   "drive_number": 16
+  },
+  {
+   "alert_number": 52,
+   "timestamp": 1798084481,
+   "timestamp_utc": "2026-12-24T03:54:41Z",
+   "name": "DI_a166_driverLeft",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects that the driver may no longer be in the driver's seat while the vehicle is not in Park.",
+   "impact": "The vehicle shifts into Park",
+   "condition": "The vehicle is not in Park and the front vehicle controller detects conditions indicating that the driver is leaving.",
+   "clear_condition": "The front vehicle controller reports that the driver's seat is occupied.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 518785,
+   "incidence_rate": 2.59,
+   "drive_number": 16
+  },
+  {
+   "alert_number": 53,
+   "timestamp": 1798085160,
+   "timestamp_utc": "2026-12-24T04:06:00Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 16
+  },
+  {
+   "alert_number": 54,
+   "timestamp": 1798087843,
+   "timestamp_utc": "2026-12-24T04:50:43Z",
+   "name": "VCFRONT_a186_noDriveChgCableCon",
+   "description": "Drive has been requested while a charge cable is connected to the vehicle. The vehicle cannot enter drive until the charge cable has been disconnected.",
+   "impact": "Vehicle will not drive until the charge cable is disconnected.",
+   "condition": "Drive request while a charge cable is connected to the vehicle.",
+   "clear_condition": "Charge cable is disconnected from the vehicle.",
+   "customer_facing_messages": [
+    "Charge cable connected to vehicle",
+    "Disconnect charge cable to drive"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 44508,
+   "incidence_rate": 0.22,
+   "drive_number": null
+  },
+  {
+   "alert_number": 55,
+   "timestamp": 1798088081,
+   "timestamp_utc": "2026-12-24T04:54:41Z",
+   "name": "EPBL_a195_parkForDriverIsLeaving",
+   "description": "The Electronic Parking Brake (EPB) reports the driver is leaving and parks the vehicle.",
+   "impact": "The EPB will be applied.",
+   "condition": "The EPB  attempted to park due to the driver being detected as leaving.",
+   "clear_condition": "The EPB reports it is not parked, or the alert clears automatically after 15 seconds.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 523800,
+   "incidence_rate": 2.61,
+   "drive_number": 18
+  },
+  {
+   "alert_number": 56,
+   "timestamp": 1798088081,
+   "timestamp_utc": "2026-12-24T04:54:41Z",
+   "name": "DI_a166_driverLeft",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects that the driver may no longer be in the driver's seat while the vehicle is not in Park.",
+   "impact": "The vehicle shifts into Park",
+   "condition": "The vehicle is not in Park and the front vehicle controller detects conditions indicating that the driver is leaving.",
+   "clear_condition": "The front vehicle controller reports that the driver's seat is occupied.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 518785,
+   "incidence_rate": 2.59,
+   "drive_number": 18
+  },
+  {
+   "alert_number": 57,
+   "timestamp": 1798091161,
+   "timestamp_utc": "2026-12-24T05:46:01Z",
+   "name": "EPBL_a195_parkForDriverIsLeaving",
+   "description": "The Electronic Parking Brake (EPB) reports the driver is leaving and parks the vehicle.",
+   "impact": "The EPB will be applied.",
+   "condition": "The EPB  attempted to park due to the driver being detected as leaving.",
+   "clear_condition": "The EPB reports it is not parked, or the alert clears automatically after 15 seconds.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 523800,
+   "incidence_rate": 2.61,
+   "drive_number": 19
+  },
+  {
+   "alert_number": 58,
+   "timestamp": 1798091161,
+   "timestamp_utc": "2026-12-24T05:46:01Z",
+   "name": "DI_a166_driverLeft",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects that the driver may no longer be in the driver's seat while the vehicle is not in Park.",
+   "impact": "The vehicle shifts into Park",
+   "condition": "The vehicle is not in Park and the front vehicle controller detects conditions indicating that the driver is leaving.",
+   "clear_condition": "The front vehicle controller reports that the driver's seat is occupied.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 518785,
+   "incidence_rate": 2.59,
+   "drive_number": 19
+  },
+  {
+   "alert_number": 59,
+   "timestamp": 1798094761,
+   "timestamp_utc": "2026-12-24T06:46:01Z",
+   "name": "EPBL_a195_parkForDriverIsLeaving",
+   "description": "The Electronic Parking Brake (EPB) reports the driver is leaving and parks the vehicle.",
+   "impact": "The EPB will be applied.",
+   "condition": "The EPB  attempted to park due to the driver being detected as leaving.",
+   "clear_condition": "The EPB reports it is not parked, or the alert clears automatically after 15 seconds.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 523800,
+   "incidence_rate": 2.61,
+   "drive_number": 20
+  },
+  {
+   "alert_number": 60,
+   "timestamp": 1798094761,
+   "timestamp_utc": "2026-12-24T06:46:01Z",
+   "name": "DI_a166_driverLeft",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects that the driver may no longer be in the driver's seat while the vehicle is not in Park.",
+   "impact": "The vehicle shifts into Park",
+   "condition": "The vehicle is not in Park and the front vehicle controller detects conditions indicating that the driver is leaving.",
+   "clear_condition": "The front vehicle controller reports that the driver's seat is occupied.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 518785,
+   "incidence_rate": 2.59,
+   "drive_number": 20
+  },
+  {
+   "alert_number": 61,
+   "timestamp": 1798101197,
+   "timestamp_utc": "2026-12-24T08:33:17Z",
+   "name": "DI_a166_driverLeft",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects that the driver may no longer be in the driver's seat while the vehicle is not in Park.",
+   "impact": "The vehicle shifts into Park",
+   "condition": "The vehicle is not in Park and the front vehicle controller detects conditions indicating that the driver is leaving.",
+   "clear_condition": "The front vehicle controller reports that the driver's seat is occupied.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 518785,
+   "incidence_rate": 2.59,
+   "drive_number": 24
+  },
+  {
+   "alert_number": 62,
+   "timestamp": 1798101197,
+   "timestamp_utc": "2026-12-24T08:33:17Z",
+   "name": "EPBL_a195_parkForDriverIsLeaving",
+   "description": "The Electronic Parking Brake (EPB) reports the driver is leaving and parks the vehicle.",
+   "impact": "The EPB will be applied.",
+   "condition": "The EPB  attempted to park due to the driver being detected as leaving.",
+   "clear_condition": "The EPB reports it is not parked, or the alert clears automatically after 15 seconds.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 523800,
+   "incidence_rate": 2.61,
+   "drive_number": 24
+  },
+  {
+   "alert_number": 63,
+   "timestamp": 1798104371,
+   "timestamp_utc": "2026-12-24T09:26:11Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": null
+  },
+  {
+   "alert_number": 64,
+   "timestamp": 1798104797,
+   "timestamp_utc": "2026-12-24T09:33:17Z",
+   "name": "DI_a166_driverLeft",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects that the driver may no longer be in the driver's seat while the vehicle is not in Park.",
+   "impact": "The vehicle shifts into Park",
+   "condition": "The vehicle is not in Park and the front vehicle controller detects conditions indicating that the driver is leaving.",
+   "clear_condition": "The front vehicle controller reports that the driver's seat is occupied.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 518785,
+   "incidence_rate": 2.59,
+   "drive_number": 25
+  },
+  {
+   "alert_number": 65,
+   "timestamp": 1798104797,
+   "timestamp_utc": "2026-12-24T09:33:17Z",
+   "name": "EPBL_a195_parkForDriverIsLeaving",
+   "description": "The Electronic Parking Brake (EPB) reports the driver is leaving and parks the vehicle.",
+   "impact": "The EPB will be applied.",
+   "condition": "The EPB  attempted to park due to the driver being detected as leaving.",
+   "clear_condition": "The EPB reports it is not parked, or the alert clears automatically after 15 seconds.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 523800,
+   "incidence_rate": 2.61,
+   "drive_number": 25
+  },
+  {
+   "alert_number": 66,
+   "timestamp": 1798107971,
+   "timestamp_utc": "2026-12-24T10:26:11Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 26
+  },
+  {
+   "alert_number": 67,
+   "timestamp": 1798110064,
+   "timestamp_utc": "2026-12-24T11:01:04Z",
+   "name": "VCFRONT_a186_noDriveChgCableCon",
+   "description": "Drive has been requested while a charge cable is connected to the vehicle. The vehicle cannot enter drive until the charge cable has been disconnected.",
+   "impact": "Vehicle will not drive until the charge cable is disconnected.",
+   "condition": "Drive request while a charge cable is connected to the vehicle.",
+   "clear_condition": "Charge cable is disconnected from the vehicle.",
+   "customer_facing_messages": [
+    "Charge cable connected to vehicle",
+    "Disconnect charge cable to drive"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 44508,
+   "incidence_rate": 0.22,
+   "drive_number": 27
+  },
+  {
+   "alert_number": 68,
+   "timestamp": 1798111970,
+   "timestamp_utc": "2026-12-24T11:32:50Z",
+   "name": "APP_w212_lcUnavailableStrikeOut",
+   "description": "The Autopilot Automatic Lane Change (ALC) feature is disabled for the rest of the drive because the driver's hands were not detected on the steering wheel / yoke after 3 audible reminders. To re-enable ALC, the driver must put the vehicle in Park and begin a new drive.",
+   "impact": "ALC is disabled for the rest of the drive. The driver must put the vehicle in Park and begin a new drive to regain ALC functionality.",
+   "condition": "After 3 audible reminders, the driver's hands are not detected on the steering wheel / yoke.",
+   "clear_condition": "Clears after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer unavailable for the rest of this drive",
+    "Hold steering wheel warning ignored multiple times"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 14609,
+   "incidence_rate": 0.07,
+   "drive_number": null
+  },
+  {
+   "alert_number": 69,
+   "timestamp": 1798113664,
+   "timestamp_utc": "2026-12-24T12:01:04Z",
+   "name": "VCFRONT_a186_noDriveChgCableCon",
+   "description": "Drive has been requested while a charge cable is connected to the vehicle. The vehicle cannot enter drive until the charge cable has been disconnected.",
+   "impact": "Vehicle will not drive until the charge cable is disconnected.",
+   "condition": "Drive request while a charge cable is connected to the vehicle.",
+   "clear_condition": "Charge cable is disconnected from the vehicle.",
+   "customer_facing_messages": [
+    "Charge cable connected to vehicle",
+    "Disconnect charge cable to drive"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 44508,
+   "incidence_rate": 0.22,
+   "drive_number": null
+  },
+  {
+   "alert_number": 70,
+   "timestamp": 1798114825,
+   "timestamp_utc": "2026-12-24T12:20:25Z",
+   "name": "APP_w073_issueEscalatedLDW",
+   "description": "The Autopilot electronic control unit (ECU) detects a lane departure event, sending an escalated Lane Departure Warning (LDW) alert for human intervention.",
+   "impact": "Visual and audible warning is issued to the driver to take control immediately to avoid the lane departure.",
+   "condition": "Hands off the steering wheel detected and vehicle begins to depart lane.",
+   "clear_condition": "The alert will clear automatically.",
+   "customer_facing_messages": [
+    "Take control immediately",
+    "Vehicle departing lane"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 177156,
+   "incidence_rate": 0.88,
+   "drive_number": 28
+  },
+  {
+   "alert_number": 71,
+   "timestamp": 1798115570,
+   "timestamp_utc": "2026-12-24T12:32:50Z",
+   "name": "APP_w212_lcUnavailableStrikeOut",
+   "description": "The Autopilot Automatic Lane Change (ALC) feature is disabled for the rest of the drive because the driver's hands were not detected on the steering wheel / yoke after 3 audible reminders. To re-enable ALC, the driver must put the vehicle in Park and begin a new drive.",
+   "impact": "ALC is disabled for the rest of the drive. The driver must put the vehicle in Park and begin a new drive to regain ALC functionality.",
+   "condition": "After 3 audible reminders, the driver's hands are not detected on the steering wheel / yoke.",
+   "clear_condition": "Clears after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer unavailable for the rest of this drive",
+    "Hold steering wheel warning ignored multiple times"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 14609,
+   "incidence_rate": 0.07,
+   "drive_number": 28
+  },
+  {
+   "alert_number": 72,
+   "timestamp": 1798118425,
+   "timestamp_utc": "2026-12-24T13:20:25Z",
+   "name": "APP_w073_issueEscalatedLDW",
+   "description": "The Autopilot electronic control unit (ECU) detects a lane departure event, sending an escalated Lane Departure Warning (LDW) alert for human intervention.",
+   "impact": "Visual and audible warning is issued to the driver to take control immediately to avoid the lane departure.",
+   "condition": "Hands off the steering wheel detected and vehicle begins to depart lane.",
+   "clear_condition": "The alert will clear automatically.",
+   "customer_facing_messages": [
+    "Take control immediately",
+    "Vehicle departing lane"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 177156,
+   "incidence_rate": 0.88,
+   "drive_number": 29
+  },
+  {
+   "alert_number": 73,
+   "timestamp": 1798123699,
+   "timestamp_utc": "2026-12-24T14:48:19Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 30
+  },
+  {
+   "alert_number": 74,
+   "timestamp": 1798126549,
+   "timestamp_utc": "2026-12-24T15:35:49Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": null
+  },
+  {
+   "alert_number": 75,
+   "timestamp": 1798127299,
+   "timestamp_utc": "2026-12-24T15:48:19Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 31
+  },
+  {
+   "alert_number": 76,
+   "timestamp": 1798128651,
+   "timestamp_utc": "2026-12-24T16:10:51Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 31
+  },
+  {
+   "alert_number": 77,
+   "timestamp": 1798130149,
+   "timestamp_utc": "2026-12-24T16:35:49Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 31
+  },
+  {
+   "alert_number": 78,
+   "timestamp": 1798132251,
+   "timestamp_utc": "2026-12-24T17:10:51Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 31
+  },
+  {
+   "alert_number": 79,
+   "timestamp": 1798133854,
+   "timestamp_utc": "2026-12-24T17:37:34Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 32
+  },
+  {
+   "alert_number": 80,
+   "timestamp": 1798137454,
+   "timestamp_utc": "2026-12-24T18:37:34Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 32
+  },
+  {
+   "alert_number": 81,
+   "timestamp": 1798145899,
+   "timestamp_utc": "2026-12-24T20:58:19Z",
+   "name": "DI_a163_shiftMotorSpeed",
+   "description": "The drive interface (DI) electronic control unit (ECU) receives a shift request from Drive to Reverse or Reverse to Drive but denies it because the vehicle speed is too high.",
+   "impact": "The shift request is denied.",
+   "condition": "There is a shift request from D to R (or vice versa) while the vehicle speed is above the alert threshold.",
+   "clear_condition": "The vehicle speed drops below the alert threshold.",
+   "customer_facing_messages": [
+    "Cannot shift gears - Vehicle speed is too high",
+    "Reduce vehicle speed and try again"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 63218,
+   "incidence_rate": 0.32,
+   "drive_number": 36
+  },
+  {
+   "alert_number": 82,
+   "timestamp": 1798149499,
+   "timestamp_utc": "2026-12-24T21:58:19Z",
+   "name": "DI_a163_shiftMotorSpeed",
+   "description": "The drive interface (DI) electronic control unit (ECU) receives a shift request from Drive to Reverse or Reverse to Drive but denies it because the vehicle speed is too high.",
+   "impact": "The shift request is denied.",
+   "condition": "There is a shift request from D to R (or vice versa) while the vehicle speed is above the alert threshold.",
+   "clear_condition": "The vehicle speed drops below the alert threshold.",
+   "customer_facing_messages": [
+    "Cannot shift gears - Vehicle speed is too high",
+    "Reduce vehicle speed and try again"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 63218,
+   "incidence_rate": 0.32,
+   "drive_number": 36
+  },
+  {
+   "alert_number": 83,
+   "timestamp": 1798151542,
+   "timestamp_utc": "2026-12-24T22:32:22Z",
+   "name": "APP_w219_lcTempUnavailableSpeed",
+   "description": "The driver attempts to activate Autosteer, but it is temporarily unavailable due to vehicle being driven over 95mph (160kmph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable while the vehicle speed is over 95mph (160kmph).",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 95mph (160kmph).",
+   "clear_condition": "The vehicle speed is under 95mph (160kmph).",
+   "customer_facing_messages": [
+    "Autosteer is speed restricted on this road",
+    "Reduce speed to engage Autosteer"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 4282,
+   "incidence_rate": 0.02,
+   "drive_number": 37
+  },
+  {
+   "alert_number": 84,
+   "timestamp": 1798151544,
+   "timestamp_utc": "2026-12-24T22:32:24Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 37
+  },
+  {
+   "alert_number": 85,
+   "timestamp": 1798151693,
+   "timestamp_utc": "2026-12-24T22:34:53Z",
+   "name": "APP_w219_lcTempUnavailableSpeed",
+   "description": "The driver attempts to activate Autosteer, but it is temporarily unavailable due to vehicle being driven over 95mph (160kmph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable while the vehicle speed is over 95mph (160kmph).",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 95mph (160kmph).",
+   "clear_condition": "The vehicle speed is under 95mph (160kmph).",
+   "customer_facing_messages": [
+    "Autosteer is speed restricted on this road",
+    "Reduce speed to engage Autosteer"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 4282,
+   "incidence_rate": 0.02,
+   "drive_number": 37
+  },
+  {
+   "alert_number": 86,
+   "timestamp": 1798151693,
+   "timestamp_utc": "2026-12-24T22:34:53Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 37
+  },
+  {
+   "alert_number": 87,
+   "timestamp": 1798154760,
+   "timestamp_utc": "2026-12-24T23:26:00Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 37
+  },
+  {
+   "alert_number": 88,
+   "timestamp": 1798155142,
+   "timestamp_utc": "2026-12-24T23:32:22Z",
+   "name": "APP_w219_lcTempUnavailableSpeed",
+   "description": "The driver attempts to activate Autosteer, but it is temporarily unavailable due to vehicle being driven over 95mph (160kmph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable while the vehicle speed is over 95mph (160kmph).",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 95mph (160kmph).",
+   "clear_condition": "The vehicle speed is under 95mph (160kmph).",
+   "customer_facing_messages": [
+    "Autosteer is speed restricted on this road",
+    "Reduce speed to engage Autosteer"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 4282,
+   "incidence_rate": 0.02,
+   "drive_number": 37
+  },
+  {
+   "alert_number": 89,
+   "timestamp": 1798155144,
+   "timestamp_utc": "2026-12-24T23:32:24Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 37
+  },
+  {
+   "alert_number": 90,
+   "timestamp": 1798155293,
+   "timestamp_utc": "2026-12-24T23:34:53Z",
+   "name": "APP_w219_lcTempUnavailableSpeed",
+   "description": "The driver attempts to activate Autosteer, but it is temporarily unavailable due to vehicle being driven over 95mph (160kmph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable while the vehicle speed is over 95mph (160kmph).",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 95mph (160kmph).",
+   "clear_condition": "The vehicle speed is under 95mph (160kmph).",
+   "customer_facing_messages": [
+    "Autosteer is speed restricted on this road",
+    "Reduce speed to engage Autosteer"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 4282,
+   "incidence_rate": 0.02,
+   "drive_number": 37
+  },
+  {
+   "alert_number": 91,
+   "timestamp": 1798155293,
+   "timestamp_utc": "2026-12-24T23:34:53Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 37
+  },
+  {
+   "alert_number": 92,
+   "timestamp": 1798158360,
+   "timestamp_utc": "2026-12-25T00:26:00Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 93,
+   "timestamp": 1798158397,
+   "timestamp_utc": "2026-12-25T00:26:37Z",
+   "name": "APP_w219_lcTempUnavailableSpeed",
+   "description": "The driver attempts to activate Autosteer, but it is temporarily unavailable due to vehicle being driven over 95mph (160kmph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable while the vehicle speed is over 95mph (160kmph).",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 95mph (160kmph).",
+   "clear_condition": "The vehicle speed is under 95mph (160kmph).",
+   "customer_facing_messages": [
+    "Autosteer is speed restricted on this road",
+    "Reduce speed to engage Autosteer"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 4282,
+   "incidence_rate": 0.02,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 94,
+   "timestamp": 1798158398,
+   "timestamp_utc": "2026-12-25T00:26:38Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 95,
+   "timestamp": 1798158403,
+   "timestamp_utc": "2026-12-25T00:26:43Z",
+   "name": "APP_w218_lcSpeedExceededLimit",
+   "description": "The driver attempts to activate Autosteer, but it is unavailable for the rest of the drive due to the vehicle being driven over 85mph (140kph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable for the rest of the drive. To regain Autopilot functionality, the driver must put the vehicle in Park and begin a new drive.",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 85mph (140kph).",
+   "clear_condition": "The vehicle enters Park.",
+   "customer_facing_messages": [
+    "Autosteer speed limit exceeded",
+    "Take control of steering wheel"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 5598,
+   "incidence_rate": 0.03,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 96,
+   "timestamp": 1798158436,
+   "timestamp_utc": "2026-12-25T00:27:16Z",
+   "name": "APP_w219_lcTempUnavailableSpeed",
+   "description": "The driver attempts to activate Autosteer, but it is temporarily unavailable due to vehicle being driven over 95mph (160kmph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable while the vehicle speed is over 95mph (160kmph).",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 95mph (160kmph).",
+   "clear_condition": "The vehicle speed is under 95mph (160kmph).",
+   "customer_facing_messages": [
+    "Autosteer is speed restricted on this road",
+    "Reduce speed to engage Autosteer"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 4282,
+   "incidence_rate": 0.02,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 97,
+   "timestamp": 1798158440,
+   "timestamp_utc": "2026-12-25T00:27:20Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 98,
+   "timestamp": 1798159238,
+   "timestamp_utc": "2026-12-25T00:40:38Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 99,
+   "timestamp": 1798161089,
+   "timestamp_utc": "2026-12-25T01:11:29Z",
+   "name": "APP_w219_lcTempUnavailableSpeed",
+   "description": "The driver attempts to activate Autosteer, but it is temporarily unavailable due to vehicle being driven over 95mph (160kmph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable while the vehicle speed is over 95mph (160kmph).",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 95mph (160kmph).",
+   "clear_condition": "The vehicle speed is under 95mph (160kmph).",
+   "customer_facing_messages": [
+    "Autosteer is speed restricted on this road",
+    "Reduce speed to engage Autosteer"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 4282,
+   "incidence_rate": 0.02,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 100,
+   "timestamp": 1798161089,
+   "timestamp_utc": "2026-12-25T01:11:29Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 101,
+   "timestamp": 1798161997,
+   "timestamp_utc": "2026-12-25T01:26:37Z",
+   "name": "APP_w219_lcTempUnavailableSpeed",
+   "description": "The driver attempts to activate Autosteer, but it is temporarily unavailable due to vehicle being driven over 95mph (160kmph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable while the vehicle speed is over 95mph (160kmph).",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 95mph (160kmph).",
+   "clear_condition": "The vehicle speed is under 95mph (160kmph).",
+   "customer_facing_messages": [
+    "Autosteer is speed restricted on this road",
+    "Reduce speed to engage Autosteer"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 4282,
+   "incidence_rate": 0.02,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 102,
+   "timestamp": 1798161998,
+   "timestamp_utc": "2026-12-25T01:26:38Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 103,
+   "timestamp": 1798162003,
+   "timestamp_utc": "2026-12-25T01:26:43Z",
+   "name": "APP_w218_lcSpeedExceededLimit",
+   "description": "The driver attempts to activate Autosteer, but it is unavailable for the rest of the drive due to the vehicle being driven over 85mph (140kph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable for the rest of the drive. To regain Autopilot functionality, the driver must put the vehicle in Park and begin a new drive.",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 85mph (140kph).",
+   "clear_condition": "The vehicle enters Park.",
+   "customer_facing_messages": [
+    "Autosteer speed limit exceeded",
+    "Take control of steering wheel"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 5598,
+   "incidence_rate": 0.03,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 104,
+   "timestamp": 1798162036,
+   "timestamp_utc": "2026-12-25T01:27:16Z",
+   "name": "APP_w219_lcTempUnavailableSpeed",
+   "description": "The driver attempts to activate Autosteer, but it is temporarily unavailable due to vehicle being driven over 95mph (160kmph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable while the vehicle speed is over 95mph (160kmph).",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 95mph (160kmph).",
+   "clear_condition": "The vehicle speed is under 95mph (160kmph).",
+   "customer_facing_messages": [
+    "Autosteer is speed restricted on this road",
+    "Reduce speed to engage Autosteer"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 4282,
+   "incidence_rate": 0.02,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 105,
+   "timestamp": 1798162040,
+   "timestamp_utc": "2026-12-25T01:27:20Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 106,
+   "timestamp": 1798162838,
+   "timestamp_utc": "2026-12-25T01:40:38Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 38
+  },
+  {
+   "alert_number": 107,
+   "timestamp": 1798164689,
+   "timestamp_utc": "2026-12-25T02:11:29Z",
+   "name": "APP_w219_lcTempUnavailableSpeed",
+   "description": "The driver attempts to activate Autosteer, but it is temporarily unavailable due to vehicle being driven over 95mph (160kmph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable while the vehicle speed is over 95mph (160kmph).",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 95mph (160kmph).",
+   "clear_condition": "The vehicle speed is under 95mph (160kmph).",
+   "customer_facing_messages": [
+    "Autosteer is speed restricted on this road",
+    "Reduce speed to engage Autosteer"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 4282,
+   "incidence_rate": 0.02,
+   "drive_number": 39
+  },
+  {
+   "alert_number": 108,
+   "timestamp": 1798164689,
+   "timestamp_utc": "2026-12-25T02:11:29Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 39
+  },
+  {
+   "alert_number": 109,
+   "timestamp": 1798165533,
+   "timestamp_utc": "2026-12-25T02:25:33Z",
+   "name": "APP_w219_lcTempUnavailableSpeed",
+   "description": "The driver attempts to activate Autosteer, but it is temporarily unavailable due to vehicle being driven over 95mph (160kmph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable while the vehicle speed is over 95mph (160kmph).",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 95mph (160kmph).",
+   "clear_condition": "The vehicle speed is under 95mph (160kmph).",
+   "customer_facing_messages": [
+    "Autosteer is speed restricted on this road",
+    "Reduce speed to engage Autosteer"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 4282,
+   "incidence_rate": 0.02,
+   "drive_number": 39
+  },
+  {
+   "alert_number": 110,
+   "timestamp": 1798165535,
+   "timestamp_utc": "2026-12-25T02:25:35Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 39
+  },
+  {
+   "alert_number": 111,
+   "timestamp": 1798169842,
+   "timestamp_utc": "2026-12-25T03:37:22Z",
+   "name": "APP_w073_issueEscalatedLDW",
+   "description": "The Autopilot electronic control unit (ECU) detects a lane departure event, sending an escalated Lane Departure Warning (LDW) alert for human intervention.",
+   "impact": "Visual and audible warning is issued to the driver to take control immediately to avoid the lane departure.",
+   "condition": "Hands off the steering wheel detected and vehicle begins to depart lane.",
+   "clear_condition": "The alert will clear automatically.",
+   "customer_facing_messages": [
+    "Take control immediately",
+    "Vehicle departing lane"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 177156,
+   "incidence_rate": 0.88,
+   "drive_number": 41
+  },
+  {
+   "alert_number": 112,
+   "timestamp": 1798171041,
+   "timestamp_utc": "2026-12-25T03:57:21Z",
+   "name": "APP_w218_lcSpeedExceededLimit",
+   "description": "The driver attempts to activate Autosteer, but it is unavailable for the rest of the drive due to the vehicle being driven over 85mph (140kph). This alert is not applicable to vehicles driving in Germany.",
+   "impact": "Autopilot features are unavailable for the rest of the drive. To regain Autopilot functionality, the driver must put the vehicle in Park and begin a new drive.",
+   "condition": "Autosteer activation is attempted while the vehicle speed is over 85mph (140kph).",
+   "clear_condition": "The vehicle enters Park.",
+   "customer_facing_messages": [
+    "Autosteer speed limit exceeded",
+    "Take control of steering wheel"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Model S 2012-2020",
+    "Model X 2015-2020"
+   ],
+   "recent_fleet_count": 5598,
+   "incidence_rate": 0.03,
+   "drive_number": 41
+  },
+  {
+   "alert_number": 113,
+   "timestamp": 1798173472,
+   "timestamp_utc": "2026-12-25T04:37:52Z",
+   "name": "UI_a108_DashcamUsbDriveGettingFull",
+   "description": "The Dashcam USB drive is running out of available space to store 60 minutes worth of Recent Clips, which may prevent the Dashcam from recording new video clips.",
+   "impact": "The Dashcam USB drive may run out of available space, and the Dashcam may stop recording.",
+   "condition": "The Dashcam USB drive has under 9GB of available space.",
+   "clear_condition": "The Dashcam USB drive has over 9GB of available space. Dashcam and Sentry Clips on the Dashcam USB drive are deleted or the Dashcam USB is reformatted.",
+   "customer_facing_messages": [
+    "Dashcam USB drive is getting full",
+    "Delete files or reformat drive"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 130899,
+   "incidence_rate": 0.65,
+   "drive_number": 41
+  },
+  {
+   "alert_number": 114,
+   "timestamp": 1798174345,
+   "timestamp_utc": "2026-12-25T04:52:25Z",
+   "name": "UI_a108_DashcamUsbDriveGettingFull",
+   "description": "The Dashcam USB drive is running out of available space to store 60 minutes worth of Recent Clips, which may prevent the Dashcam from recording new video clips.",
+   "impact": "The Dashcam USB drive may run out of available space, and the Dashcam may stop recording.",
+   "condition": "The Dashcam USB drive has under 9GB of available space.",
+   "clear_condition": "The Dashcam USB drive has over 9GB of available space. Dashcam and Sentry Clips on the Dashcam USB drive are deleted or the Dashcam USB is reformatted.",
+   "customer_facing_messages": [
+    "Dashcam USB drive is getting full",
+    "Delete files or reformat drive"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 130899,
+   "incidence_rate": 0.65,
+   "drive_number": null
+  },
+  {
+   "alert_number": 115,
+   "timestamp": 1798177067,
+   "timestamp_utc": "2026-12-25T05:37:47Z",
+   "name": "APP_w269_autopilotLimited",
+   "description": "The Autopilot electronic control unit (ECU) has detected a condition on the vehicle which limits Autopilot feature availability.",
+   "impact": "Autopilot features may not be available, or may not function as expected.",
+   "condition": "The Autopilot electronic control unit (ECU) has detected blocked cameras, loss of communication with cameras, or a turn indicator light that is not operating as expected.",
+   "clear_condition": "All cameras are unblocked. The Autopilot electronic control unit (ECU) can communicate with cameras and turn signals.",
+   "customer_facing_messages": [
+    "Autopilot features limited",
+    "Features may be restored on next drive"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 1694875,
+   "incidence_rate": 8.46,
+   "drive_number": 42
+  },
+  {
+   "alert_number": 116,
+   "timestamp": 1798177328,
+   "timestamp_utc": "2026-12-25T05:42:08Z",
+   "name": "APP_w269_autopilotLimited",
+   "description": "The Autopilot electronic control unit (ECU) has detected a condition on the vehicle which limits Autopilot feature availability.",
+   "impact": "Autopilot features may not be available, or may not function as expected.",
+   "condition": "The Autopilot electronic control unit (ECU) has detected blocked cameras, loss of communication with cameras, or a turn indicator light that is not operating as expected.",
+   "clear_condition": "All cameras are unblocked. The Autopilot electronic control unit (ECU) can communicate with cameras and turn signals.",
+   "customer_facing_messages": [
+    "Autopilot features limited",
+    "Features may be restored on next drive"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 1694875,
+   "incidence_rate": 8.46,
+   "drive_number": 42
+  },
+  {
+   "alert_number": 117,
+   "timestamp": 1798185982,
+   "timestamp_utc": "2026-12-25T08:06:22Z",
+   "name": "UI_a108_DashcamUsbDriveGettingFull",
+   "description": "The Dashcam USB drive is running out of available space to store 60 minutes worth of Recent Clips, which may prevent the Dashcam from recording new video clips.",
+   "impact": "The Dashcam USB drive may run out of available space, and the Dashcam may stop recording.",
+   "condition": "The Dashcam USB drive has under 9GB of available space.",
+   "clear_condition": "The Dashcam USB drive has over 9GB of available space. Dashcam and Sentry Clips on the Dashcam USB drive are deleted or the Dashcam USB is reformatted.",
+   "customer_facing_messages": [
+    "Dashcam USB drive is getting full",
+    "Delete files or reformat drive"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 130899,
+   "incidence_rate": 0.65,
+   "drive_number": null
+  },
+  {
+   "alert_number": 118,
+   "timestamp": 1798189885,
+   "timestamp_utc": "2026-12-25T09:11:25Z",
+   "name": "APP_w073_issueEscalatedLDW",
+   "description": "The Autopilot electronic control unit (ECU) detects a lane departure event, sending an escalated Lane Departure Warning (LDW) alert for human intervention.",
+   "impact": "Visual and audible warning is issued to the driver to take control immediately to avoid the lane departure.",
+   "condition": "Hands off the steering wheel detected and vehicle begins to depart lane.",
+   "clear_condition": "The alert will clear automatically.",
+   "customer_facing_messages": [
+    "Take control immediately",
+    "Vehicle departing lane"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 177156,
+   "incidence_rate": 0.88,
+   "drive_number": 44
+  },
+  {
+   "alert_number": 119,
+   "timestamp": 1798189886,
+   "timestamp_utc": "2026-12-25T09:11:26Z",
+   "name": "DI_a191_brakeShiftReq",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects a shift request the requires the brake pedal be pressed.",
+   "impact": "The DI ECU denies the shift request.",
+   "condition": "There is a shift request that requires the brake pedal to be pressed, and is it not pressed before the end of the timeout period.",
+   "clear_condition": "Clears automatically after a few seconds.",
+   "customer_facing_messages": [
+    "Press brake pedal to shift gears"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 180213,
+   "incidence_rate": 0.9,
+   "drive_number": 44
+  },
+  {
+   "alert_number": 120,
+   "timestamp": 1798189946,
+   "timestamp_utc": "2026-12-25T09:12:26Z",
+   "name": "UI_a001_DriverDoorOpen",
+   "description": "The driver door is detected as open when the vehicle is shifted into a gear other than Park, which may lead to the driver door being open while driving.",
+   "impact": "The driver door may be open while driving.",
+   "condition": "The driver door is detected as open when the vehicle is shifted into the Drive, Reverse, or Neutral gears.",
+   "clear_condition": "The vehicle is shifted into the Park gear or the driver door is detected as closed.",
+   "customer_facing_messages": [
+    "Driver's door open",
+    "Proceed with caution"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 281284,
+   "incidence_rate": 1.4,
+   "drive_number": 44
+  },
+  {
+   "alert_number": 121,
+   "timestamp": 1798189946,
+   "timestamp_utc": "2026-12-25T09:12:26Z",
+   "name": "EPBL_a195_parkForDriverIsLeaving",
+   "description": "The Electronic Parking Brake (EPB) reports the driver is leaving and parks the vehicle.",
+   "impact": "The EPB will be applied.",
+   "condition": "The EPB  attempted to park due to the driver being detected as leaving.",
+   "clear_condition": "The EPB reports it is not parked, or the alert clears automatically after 15 seconds.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+"
+   ],
+   "recent_fleet_count": 523800,
+   "incidence_rate": 2.61,
+   "drive_number": 44
+  },
+  {
+   "alert_number": 122,
+   "timestamp": 1798189946,
+   "timestamp_utc": "2026-12-25T09:12:26Z",
+   "name": "DI_a166_driverLeft",
+   "description": "The drive interface (DI) electronic control unit (ECU) detects that the driver may no longer be in the driver's seat while the vehicle is not in Park.",
+   "impact": "The vehicle shifts into Park",
+   "condition": "The vehicle is not in Park and the front vehicle controller detects conditions indicating that the driver is leaving.",
+   "clear_condition": "The front vehicle controller reports that the driver's seat is occupied.",
+   "customer_facing_messages": [
+    "Vehicle automatically parked to prevent rollaway",
+    "Fasten seatbelt and close door to stay in gear"
+   ],
+   "audiences": [
+    "customer"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2021+",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 518785,
+   "incidence_rate": 2.59,
+   "drive_number": 44
+  },
+  {
+   "alert_number": 123,
+   "timestamp": 1798197017,
+   "timestamp_utc": "2026-12-25T11:10:17Z",
+   "name": "APP_w269_autopilotLimited",
+   "description": "The Autopilot electronic control unit (ECU) has detected a condition on the vehicle which limits Autopilot feature availability.",
+   "impact": "Autopilot features may not be available, or may not function as expected.",
+   "condition": "The Autopilot electronic control unit (ECU) has detected blocked cameras, loss of communication with cameras, or a turn indicator light that is not operating as expected.",
+   "clear_condition": "All cameras are unblocked. The Autopilot electronic control unit (ECU) can communicate with cameras and turn signals.",
+   "customer_facing_messages": [
+    "Autopilot features limited",
+    "Features may be restored on next drive"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 1694875,
+   "incidence_rate": 8.46,
+   "drive_number": 45
+  },
+  {
+   "alert_number": 124,
+   "timestamp": 1798198149,
+   "timestamp_utc": "2026-12-25T11:29:09Z",
+   "name": "APP_w207_autosteerUnavailable",
+   "description": "An attempt is made to engage Autosteer, but Autosteer is not available. Autosteer will not be activated.",
+   "impact": "Autosteer will not be activated.",
+   "condition": "Attempt is made to engage Autosteer when the feature is not available.",
+   "clear_condition": "This alert will automatically clear after 5 seconds.",
+   "customer_facing_messages": [
+    "Autosteer temporarily unavailable"
+   ],
+   "audiences": [
+    "customer",
+    "service"
+   ],
+   "models": [
+    "Cybertruck",
+    "Model 3 2017-2023",
+    "Model 3 2024+",
+    "Model S 2012-2020",
+    "Model S 2021+",
+    "Model X 2015-2020",
+    "Model X 2021+",
+    "Model Y",
+    "Model Y 2025+",
+    "Semitruck"
+   ],
+   "recent_fleet_count": 218291,
+   "incidence_rate": 1.09,
+   "drive_number": 45
+  }
+ ]
+}

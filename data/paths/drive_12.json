@@ -1,0 +1,70 @@
+{
+ "drive_number": 12,
+ "drive_started_at": 1798076162,
+ "drive_ended_at": 1798076206,
+ "from": "2200 Louisiana Blvd NE, Albuquerque, New Mexico 87110, United States",
+ "to": "7101 Arvada Avenue Northeast, Albuquerque, New Mexico 87110, United States",
+ "point_count": 5,
+ "points": [
+  {
+   "drive_number": 12,
+   "timestamp": 1798076162,
+   "latitude": 35.10423,
+   "longitude": -106.56571,
+   "heading": null,
+   "battery_level": 79,
+   "speed": 0,
+   "odometer": 106575.94,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T01:36:02Z"
+  },
+  {
+   "drive_number": 12,
+   "timestamp": 1798076172,
+   "latitude": 35.10421,
+   "longitude": -106.56574,
+   "heading": 236,
+   "battery_level": 79,
+   "speed": 0,
+   "odometer": 106575.945,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T01:36:12Z"
+  },
+  {
+   "drive_number": 12,
+   "timestamp": 1798076175,
+   "latitude": 35.10421,
+   "longitude": -106.56574,
+   "heading": 236,
+   "battery_level": 79,
+   "speed": 0,
+   "odometer": 106575.945,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T01:36:15Z"
+  },
+  {
+   "drive_number": 12,
+   "timestamp": 1798076202,
+   "latitude": 35.10435,
+   "longitude": -106.56625,
+   "heading": 285,
+   "battery_level": 79,
+   "speed": 13,
+   "odometer": 106576.01,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T01:36:42Z"
+  },
+  {
+   "drive_number": 12,
+   "timestamp": 1798076206,
+   "latitude": 35.104412,
+   "longitude": -106.56624,
+   "heading": 9,
+   "battery_level": 79,
+   "speed": 0,
+   "odometer": 106576.02,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T01:36:46Z"
+  }
+ ]
+}

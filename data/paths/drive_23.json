@@ -1,0 +1,58 @@
+{
+ "drive_number": 23,
+ "drive_started_at": 1798099820,
+ "drive_ended_at": 1798099855,
+ "from": "105 East 12th Street, Shamrock, Texas 79079, United States",
+ "to": "107 East 12th Street, Shamrock, Texas 79079, United States",
+ "point_count": 4,
+ "points": [
+  {
+   "drive_number": 23,
+   "timestamp": 1798099832,
+   "latitude": 35.22688,
+   "longitude": -100.24844,
+   "heading": null,
+   "battery_level": 18,
+   "speed": 4,
+   "odometer": 106953.53,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T08:10:32Z"
+  },
+  {
+   "drive_number": 23,
+   "timestamp": 1798099837,
+   "latitude": 35.22688,
+   "longitude": -100.24844,
+   "heading": null,
+   "battery_level": 18,
+   "speed": 4,
+   "odometer": 106953.53,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T08:10:37Z"
+  },
+  {
+   "drive_number": 23,
+   "timestamp": 1798099842,
+   "latitude": 35.226875,
+   "longitude": -100.24848,
+   "heading": 263,
+   "battery_level": 18,
+   "speed": 4,
+   "odometer": 106953.55,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T08:10:42Z"
+  },
+  {
+   "drive_number": 23,
+   "timestamp": 1798099855,
+   "latitude": 35.22676,
+   "longitude": -100.24843,
+   "heading": 157,
+   "battery_level": 18,
+   "speed": 0,
+   "odometer": 106953.55,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T08:10:55Z"
+  }
+ ]
+}

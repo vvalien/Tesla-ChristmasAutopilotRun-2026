@@ -1,0 +1,58 @@
+{
+ "drive_number": 17,
+ "drive_started_at": 1798085175,
+ "drive_ended_at": 1798085281,
+ "from": "2624 South Adams Street, Tucumcari, New Mexico 88401, United States",
+ "to": "2624 South Adams Street, Tucumcari, New Mexico 88401, United States",
+ "point_count": 4,
+ "points": [
+  {
+   "drive_number": 17,
+   "timestamp": 1798085254,
+   "latitude": 35.15395,
+   "longitude": -103.72272,
+   "heading": null,
+   "battery_level": 9,
+   "speed": 0,
+   "odometer": 106747.09,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T04:07:34Z"
+  },
+  {
+   "drive_number": 17,
+   "timestamp": 1798085259,
+   "latitude": 35.15392,
+   "longitude": -103.72272,
+   "heading": 180,
+   "battery_level": 9,
+   "speed": 0,
+   "odometer": 106747.09,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T04:07:39Z"
+  },
+  {
+   "drive_number": 17,
+   "timestamp": 1798085263,
+   "latitude": 35.153893,
+   "longitude": -103.72272,
+   "heading": 180,
+   "battery_level": 9,
+   "speed": 0,
+   "odometer": 106747.09,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T04:07:43Z"
+  },
+  {
+   "drive_number": 17,
+   "timestamp": 1798085281,
+   "latitude": 35.15393,
+   "longitude": -103.72257,
+   "heading": 76,
+   "battery_level": 9,
+   "speed": 0,
+   "odometer": 106747.11,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T04:08:01Z"
+  }
+ ]
+}

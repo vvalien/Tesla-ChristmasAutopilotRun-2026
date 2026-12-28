@@ -1,0 +1,82 @@
+{
+ "drive_number": 33,
+ "drive_started_at": 1798138738,
+ "drive_ended_at": 1798138839,
+ "from": "1401 Pinecrest Shopping Ctr, Brinkley, Arkansas 72021, United States",
+ "to": "1507 North Main Street, Brinkley, Arkansas 72021, United States",
+ "point_count": 6,
+ "points": [
+  {
+   "drive_number": 33,
+   "timestamp": 1798138738,
+   "latitude": 34.90495,
+   "longitude": -91.20007,
+   "heading": null,
+   "battery_level": 65,
+   "speed": 0,
+   "odometer": 107522.03,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T18:58:58Z"
+  },
+  {
+   "drive_number": 33,
+   "timestamp": 1798138743,
+   "latitude": 34.90498,
+   "longitude": -91.200066,
+   "heading": 8,
+   "battery_level": 65,
+   "speed": 0,
+   "odometer": 107522.04,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T18:59:03Z"
+  },
+  {
+   "drive_number": 33,
+   "timestamp": 1798138773,
+   "latitude": 34.904842,
+   "longitude": -91.19841,
+   "heading": 95,
+   "battery_level": 65,
+   "speed": 14,
+   "odometer": 107522.13,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T18:59:33Z"
+  },
+  {
+   "drive_number": 33,
+   "timestamp": 1798138803,
+   "latitude": 34.904842,
+   "longitude": -91.19841,
+   "heading": 95,
+   "battery_level": 65,
+   "speed": 0,
+   "odometer": 107522.13,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T19:00:03Z"
+  },
+  {
+   "drive_number": 33,
+   "timestamp": 1798138814,
+   "latitude": 34.904846,
+   "longitude": -91.19835,
+   "heading": 86,
+   "battery_level": 65,
+   "speed": 0,
+   "odometer": 107522.13,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T19:00:14Z"
+  },
+  {
+   "drive_number": 33,
+   "timestamp": 1798138839,
+   "latitude": 34.906944,
+   "longitude": -91.19835,
+   "heading": 0,
+   "battery_level": 65,
+   "speed": 0,
+   "odometer": 107522.3,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T19:00:39Z"
+  }
+ ]
+}

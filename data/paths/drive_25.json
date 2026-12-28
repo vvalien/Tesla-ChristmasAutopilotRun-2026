@@ -1,0 +1,46 @@
+{
+ "drive_number": 25,
+ "drive_started_at": 1798104781,
+ "drive_ended_at": 1798104797,
+ "from": "2001 East 7th Street, Elk City, Oklahoma 73644, United States",
+ "to": "103 Regional Dr, Elk City, Oklahoma 73644, United States",
+ "point_count": 3,
+ "points": [
+  {
+   "drive_number": 25,
+   "timestamp": 1798104781,
+   "latitude": 35.408195,
+   "longitude": -99.37969,
+   "heading": null,
+   "battery_level": 74,
+   "speed": 0,
+   "odometer": 107008.45,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T09:33:01Z"
+  },
+  {
+   "drive_number": 25,
+   "timestamp": 1798104786,
+   "latitude": 35.40822,
+   "longitude": -99.379654,
+   "heading": 55,
+   "battery_level": 74,
+   "speed": 0,
+   "odometer": 107008.45,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T09:33:06Z"
+  },
+  {
+   "drive_number": 25,
+   "timestamp": 1798104797,
+   "latitude": 35.408264,
+   "longitude": -99.37944,
+   "heading": 78,
+   "battery_level": 74,
+   "speed": 0,
+   "odometer": 107008.48,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T09:33:17Z"
+  }
+ ]
+}

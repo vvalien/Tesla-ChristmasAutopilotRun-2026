@@ -1,0 +1,70 @@
+{
+ "drive_number": 8,
+ "drive_started_at": 1798064627,
+ "drive_ended_at": 1798064677,
+ "from": "111 Twin Buttes Road, Gallup, New Mexico 87301, United States",
+ "to": "111 Twin Buttes Road, Gallup, New Mexico 87301, United States",
+ "point_count": 5,
+ "points": [
+  {
+   "drive_number": 8,
+   "timestamp": 1798064627,
+   "latitude": 35.50554,
+   "longitude": -108.82829,
+   "heading": null,
+   "battery_level": 6,
+   "speed": 0,
+   "odometer": 106427.47,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-23T22:23:47Z"
+  },
+  {
+   "drive_number": 8,
+   "timestamp": 1798064647,
+   "latitude": 35.50554,
+   "longitude": -108.82829,
+   "heading": null,
+   "battery_level": 6,
+   "speed": 0,
+   "odometer": 106427.47,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-23T22:24:07Z"
+  },
+  {
+   "drive_number": 8,
+   "timestamp": 1798064651,
+   "latitude": 35.505505,
+   "longitude": -108.828255,
+   "heading": 135,
+   "battery_level": 6,
+   "speed": 1,
+   "odometer": 106427.47,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-23T22:24:11Z"
+  },
+  {
+   "drive_number": 8,
+   "timestamp": 1798064663,
+   "latitude": 35.50537,
+   "longitude": -108.82798,
+   "heading": 116,
+   "battery_level": 6,
+   "speed": 1,
+   "odometer": 106427.49,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-23T22:24:23Z"
+  },
+  {
+   "drive_number": 8,
+   "timestamp": 1798064677,
+   "latitude": 35.50533,
+   "longitude": -108.82807,
+   "heading": 246,
+   "battery_level": 6,
+   "speed": 0,
+   "odometer": 106427.51,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-23T22:24:37Z"
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "drives": [
+  {
+   "drive_number": 1,
+   "file": "data/paths/drive_01.json",
+   "point_count": 224
+  },
+  {
+   "drive_number": 2,
+   "file": "data/paths/drive_02.json",
+   "point_count": 157
+  },
+  {
+   "drive_number": 3,
+   "file": "data/paths/drive_03.json",
+   "point_count": 72
+  },
+  {
+   "drive_number": 4,
+   "file": "data/paths/drive_04.json",
+   "point_count": 137
+  },
+  {
+   "drive_number": 5,
+   "file": "data/paths/drive_05.json",
+   "point_count": 214
+  },
+  {
+   "drive_number": 6,
+   "file": "data/paths/drive_06.json",
+   "point_count": 209
+  },
+  {
+   "drive_number": 7,
+   "file": "data/paths/drive_07.json",
+   "point_count": 137
+  },
+  {
+   "drive_number": 8,
+   "file": "data/paths/drive_08.json",
+   "point_count": 5
+  },
+  {
+   "drive_number": 9,
+   "file": "data/paths/drive_09.json",
+   "point_count": 100
+  },
+  {
+   "drive_number": 10,
+   "file": "data/paths/drive_10.json",
+   "point_count": 139
+  },
+  {
+   "drive_number": 11,
+   "file": "data/paths/drive_11.json",
+   "point_count": 3
+  },
+  {
+   "drive_number": 12,
+   "file": "data/paths/drive_12.json",
+   "point_count": 5
+  },
+  {
+   "drive_number": 13,
+   "file": "data/paths/drive_13.json",
+   "point_count": 5
+  },
+  {
+   "drive_number": 14,
+   "file": "data/paths/drive_14.json",
+   "point_count": 181
+  },
+  {
+   "drive_number": 15,
+   "file": "data/paths/drive_15.json",
+   "point_count": 4
+  },
+  {
+   "drive_number": 16,
+   "file": "data/paths/drive_16.json",
+   "point_count": 90
+  },
+  {
+   "drive_number": 17,
+   "file": "data/paths/drive_17.json",
+   "point_count": 4
+  },
+  {
+   "drive_number": 18,
+   "file": "data/paths/drive_18.json",
+   "point_count": 6
+  },
+  {
+   "drive_number": 19,
+   "file": "data/paths/drive_19.json",
+   "point_count": 180
+  },
+  {
+   "drive_number": 20,
+   "file": "data/paths/drive_20.json",
+   "point_count": 3
+  },
+  {
+   "drive_number": 21,
+   "file": "data/paths/drive_21.json",
+   "point_count": 27
+  },
+  {
+   "drive_number": 22,
+   "file": "data/paths/drive_22.json",
+   "point_count": 130
+  },
+  {
+   "drive_number": 23,
+   "file": "data/paths/drive_23.json",
+   "point_count": 4
+  },
+  {
+   "drive_number": 24,
+   "file": "data/paths/drive_24.json",
+   "point_count": 89
+  },
+  {
+   "drive_number": 25,
+   "file": "data/paths/drive_25.json",
+   "point_count": 3
+  },
+  {
+   "drive_number": 26,
+   "file": "data/paths/drive_26.json",
+   "point_count": 109
+  },
+  {
+   "drive_number": 27,
+   "file": "data/paths/drive_27.json",
+   "point_count": 67
+  },
+  {
+   "drive_number": 28,
+   "file": "data/paths/drive_28.json",
+   "point_count": 64
+  },
+  {
+   "drive_number": 29,
+   "file": "data/paths/drive_29.json",
+   "point_count": 95
+  },
+  {
+   "drive_number": 30,
+   "file": "data/paths/drive_30.json",
+   "point_count": 161
+  },
+  {
+   "drive_number": 31,
+   "file": "data/paths/drive_31.json",
+   "point_count": 180
+  },
+  {
+   "drive_number": 32,
+   "file": "data/paths/drive_32.json",
+   "point_count": 140
+  },
+  {
+   "drive_number": 33,
+   "file": "data/paths/drive_33.json",
+   "point_count": 6
+  },
+  {
+   "drive_number": 34,
+   "file": "data/paths/drive_34.json",
+   "point_count": 100
+  },
+  {
+   "drive_number": 35,
+   "file": "data/paths/drive_35.json",
+   "point_count": 55
+  },
+  {
+   "drive_number": 36,
+   "file": "data/paths/drive_36.json",
+   "point_count": 146
+  },
+  {
+   "drive_number": 37,
+   "file": "data/paths/drive_37.json",
+   "point_count": 175
+  },
+  {
+   "drive_number": 38,
+   "file": "data/paths/drive_38.json",
+   "point_count": 155
+  },
+  {
+   "drive_number": 39,
+   "file": "data/paths/drive_39.json",
+   "point_count": 123
+  },
+  {
+   "drive_number": 40,
+   "file": "data/paths/drive_40.json",
+   "point_count": 3
+  },
+  {
+   "drive_number": 41,
+   "file": "data/paths/drive_41.json",
+   "point_count": 161
+  },
+  {
+   "drive_number": 42,
+   "file": "data/paths/drive_42.json",
+   "point_count": 117
+  },
+  {
+   "drive_number": 43,
+   "file": "data/paths/drive_43.json",
+   "point_count": 175
+  },
+  {
+   "drive_number": 44,
+   "file": "data/paths/drive_44.json",
+   "point_count": 131
+  },
+  {
+   "drive_number": 45,
+   "file": "data/paths/drive_45.json",
+   "point_count": 202
+  }
+ ],
+ "total_points": 4493
+}

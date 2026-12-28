@@ -1,0 +1,46 @@
+{
+ "drive_number": 20,
+ "drive_started_at": 1798094746,
+ "drive_ended_at": 1798094761,
+ "from": "8231 West Amarillo Boulevard, Amarillo, Texas 79124, United States",
+ "to": "8271 West Amarillo Boulevard, Amarillo, Texas 79124, United States",
+ "point_count": 3,
+ "points": [
+  {
+   "drive_number": 20,
+   "timestamp": 1798094746,
+   "latitude": 35.189007,
+   "longitude": -101.931496,
+   "heading": null,
+   "battery_level": 69,
+   "speed": 0,
+   "odometer": 106854.37,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T06:45:46Z"
+  },
+  {
+   "drive_number": 20,
+   "timestamp": 1798094750,
+   "latitude": 35.189007,
+   "longitude": -101.93146,
+   "heading": 90,
+   "battery_level": 69,
+   "speed": 0,
+   "odometer": 106854.37,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T06:45:50Z"
+  },
+  {
+   "drive_number": 20,
+   "timestamp": 1798094761,
+   "latitude": 35.18875,
+   "longitude": -101.93129,
+   "heading": 147,
+   "battery_level": 69,
+   "speed": 0,
+   "odometer": 106854.39,
+   "autopilot": false,
+   "timestamp_utc": "2026-12-24T06:46:01Z"
+  }
+ ]
+}
